@@ -1,0 +1,6 @@
+{
+  "name": "WP Store",
+  "description": "A digital products marketplace for buying and selling digital goods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
